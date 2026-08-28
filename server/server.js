@@ -107,6 +107,19 @@ app.post('/api/upload', upload.single('image'), (req, res) => {
   });
 });
 
-app.listen(PORT, () => {
+// Serve static assets from public and dist
+const publicDir = path.join(__dirname, '..', 'public');
+const distDir = path.join(__dirname, '..', 'dist');
+
+app.use(express.static(publicDir));
+if (fs.existsSync(distDir)) {
+  app.use(express.static(distDir));
+  app.use((req, res, next) => {
+    if (req.path.startsWith('/api')) return next();
+    res.sendFile(path.join(distDir, 'index.html'));
+  });
+}
+
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`🎂 Birthday Backend Server running on http://localhost:${PORT}`);
 });

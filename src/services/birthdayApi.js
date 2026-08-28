@@ -7,7 +7,10 @@ const API_BASE_URL = '/api';
  */
 export async function getBirthdayConfig() {
   try {
-    const response = await fetch(`${API_BASE_URL}/birthday`);
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 2000);
+    const response = await fetch(`${API_BASE_URL}/birthday`, { signal: controller.signal });
+    clearTimeout(timeoutId);
     if (!response.ok) throw new Error('API server returned error');
     const result = await response.json();
     if (result.success && result.data) {

@@ -13,7 +13,6 @@ import defaultBirthdayConfig from '../config/birthdayConfig';
 export default function Home() {
   const [config, setConfig] = useState(defaultBirthdayConfig);
   const [currentScreen, setCurrentScreen] = useState('unlock'); // 'unlock' | 'surprise' | 'celebration' | 'gallery' | 'gifts' | 'final'
-  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     async function loadData() {
@@ -24,8 +23,6 @@ export default function Home() {
         }
       } catch (e) {
         console.error('Error loading config:', e);
-      } finally {
-        setLoading(false);
       }
     }
     loadData();
@@ -38,16 +35,7 @@ export default function Home() {
   const handleFinishGifts = () => setCurrentScreen('final');
   const handleReplay = () => setCurrentScreen('unlock');
 
-  if (loading) {
-    return (
-      <Layout>
-        <div className="flex-1 flex flex-col items-center justify-center text-center">
-          <div className="w-12 h-12 rounded-full border-4 border-purple-300 border-t-purple-600 animate-spin mb-3" />
-          <p className="text-purple-700 font-playful font-semibold text-lg">Preparing your magical surprise... ✨</p>
-        </div>
-      </Layout>
-    );
-  }
+
 
   return (
     <Layout audioSrc={config.music?.audioSrc || '/assets/music/birthday.mp3'}>
