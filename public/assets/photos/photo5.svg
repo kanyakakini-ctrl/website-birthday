@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD6A5" />
+      <stop offset="50%" stop-color="#FDFFB6" />
+      <stop offset="100%" stop-color="#CAFFBF" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="700" rx="36" fill="url(#bg5)" />
+  <rect x="25" y="25" width="550" height="650" rx="28" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-dasharray="14 10" opacity="0.8" />
+  <rect x="50" y="50" width="500" height="500" rx="24" fill="#FFFFFF" opacity="0.85" />
+  <g transform="translate(300, 260) scale(1.3)" text-anchor="middle">
+    <!-- Cake Icon -->
+    <rect x="-35" y="-10" width="70" height="45" rx="8" fill="#F4A261" />
+    <rect x="-35" y="-10" width="70" height="15" rx="6" fill="#FFF1E6" />
+    <rect x="-4" y="-30" width="8" height="20" rx="2" fill="#E76F51" />
+    <ellipse cx="0" cy="-35" rx="5" ry="8" fill="#FFD166" />
+  </g>
+  <text x="300" y="440" font-family="'Fredoka', 'Quicksand', sans-serif" font-size="34" font-weight="700" fill="#5E503F" text-anchor="middle">PHOTO_5</text>
+  <text x="300" y="480" font-family="'Quicksand', sans-serif" font-size="20" font-weight="600" fill="#9A8C98" text-anchor="middle">✨ Sweet times & happy vibes ✨</text>
+  <rect x="150" y="580" width="300" height="54" rx="27" fill="#E76F51" />
+  <text x="300" y="615" font-family="'Quicksand', sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">💫 Forever Grateful 💫</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bannerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF9AA2" />
+      <stop offset="50%" stop-color="#FFB7B2" />
+      <stop offset="100%" stop-color="#FFDAC1" />
+    </linearGradient>
+  </defs>
+  <!-- Flag bunting triangles -->
+  <polygon points="20,10 60,10 40,70" fill="#FFB7B2" />
+  <polygon points="70,10 110,10 90,70" fill="#FFDAC1" />
+  <polygon points="120,10 160,10 140,70" fill="#E2F0CB" />
+  <polygon points="170,10 210,10 190,70" fill="#B5EAD7" />
+  <polygon points="220,10 260,10 240,70" fill="#C7CEEA" />
+  <polygon points="270,10 310,10 290,70" fill="#FFCCD5" />
+  <polygon points="320,10 360,10 340,70" fill="#FFEAA7" />
+  <polygon points="370,10 410,10 390,70" fill="#B5EAD7" />
+  <polygon points="420,10 460,10 440,70" fill="#FF9AA2" />
+  
+  <!-- Garland string -->
+  <path d="M 10 15 Q 250 45 490 15" fill="none" stroke="#9A8C98" stroke-width="3" stroke-dasharray="6 4" />
+</svg>

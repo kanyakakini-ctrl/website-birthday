@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cakeCream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9E6" />
+      <stop offset="100%" stop-color="#FFEAA7" />
+    </linearGradient>
+    <linearGradient id="cakeBase" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF9AA2" />
+      <stop offset="100%" stop-color="#FF6B8B" />
+    </linearGradient>
+  </defs>
+  <!-- Cake Plate -->
+  <ellipse cx="100" cy="175" rx="85" ry="14" fill="#E8DFF5" />
+  <!-- Bottom Tier -->
+  <path d="M 35 120 C 35 120 40 165 100 165 C 160 165 165 120 165 120 L 165 105 C 165 105 160 115 100 115 C 40 115 35 105 35 105 Z" fill="url(#cakeBase)" />
+  <ellipse cx="100" cy="110" rx="65" ry="12" fill="url(#cakeCream)" />
+  <!-- Cream Drips -->
+  <path d="M 35 110 Q 45 125 55 112 Q 65 128 75 112 Q 85 130 95 114 Q 105 132 115 112 Q 125 128 135 113 Q 145 126 155 112 Q 165 120 165 110 Z" fill="#FFFFFF" />
+  
+  <!-- Top Tier -->
+  <path d="M 55 75 C 55 75 60 110 100 110 C 140 110 145 75 145 75 L 145 65 C 145 65 140 75 100 75 C 60 75 55 65 55 65 Z" fill="#B5EAD7" />
+  <ellipse cx="100" cy="68" rx="45" ry="10" fill="url(#cakeCream)" />
+  <!-- Top Cream Drips -->
+  <path d="M 55 68 Q 65 80 75 70 Q 85 82 95 70 Q 105 84 115 70 Q 125 80 135 70 Q 145 76 145 68 Z" fill="#FFFFFF" />
+
+  <!-- Strawberries / Toppings -->
+  <circle cx="80" cy="62" r="7" fill="#FF4757" />
+  <circle cx="120" cy="62" r="7" fill="#FF4757" />
+  <circle cx="100" cy="64" r="8" fill="#FF4757" />
+  
+  <!-- Candles -->
+  <rect x="97" y="30" width="6" height="28" rx="3" fill="#A855F7" />
+  <ellipse cx="100" cy="22" rx="4" ry="7" fill="#FFA502" />
+  <ellipse cx="100" cy="20" rx="2" ry="4" fill="#FFEAA7" />
+  
+  <!-- Sparkles -->
+  <circle cx="30" cy="40" r="3" fill="#FFD166" />
+  <circle cx="170" cy="45" r="4" fill="#FFD166" />
+  <circle cx="160" cy="90" r="3" fill="#FF6B8B" />
+</svg>

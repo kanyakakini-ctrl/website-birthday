@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --pastel-lavender: #E8DFF5;
+    --pastel-purple: #DCD6F7;
+    --pastel-cream: #FFFDF0;
+    --pastel-pink: #FCE1E4;
+    --pastel-yellow: #FCF4DD;
+    --pastel-mint: #DDEDEA;
+    --pastel-blue: #DAEAF6;
+    --text-primary: #4A4458;
+    --text-secondary: #7A7289;
+  }
+
+  body {
+    font-family: 'Quicksand', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #ECE7F6;
+    color: var(--text-primary);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  #root {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+}
+
+/* Custom Typography Utilities */
+.font-handwritten {
+  font-family: 'Caveat', 'Sacramento', cursive;
+}
+
+.font-playful {
+  font-family: 'Fredoka', 'Outfit', cursive, sans-serif;
+}
+
+.font-cursive {
+  font-family: 'Sacramento', 'Caveat', cursive;
+}
+
+.font-body {
+  font-family: 'Quicksand', sans-serif;
+}
+
+/* Wavy Decorative Borders */
+.wavy-border {
+  border-radius: 28px;
+  background-image: radial-gradient(circle at 100% 100%, transparent 12px, #ffffff 13px);
+}
+
+.card-shadow {
+  box-shadow: 0 14px 35px -5px rgba(120, 100, 160, 0.18), 0 8px 16px -6px rgba(120, 100, 160, 0.12);
+}
+
+.card-shadow-lg {
+  box-shadow: 0 20px 45px -8px rgba(100, 75, 145, 0.25), 0 10px 22px -6px rgba(100, 75, 145, 0.15);
+}
+
+.soft-glow {
+  filter: drop-shadow(0 0 15px rgba(198, 172, 255, 0.6));
+}
+
+/* Cute Scallop / Stamp Border styling */
+.stamp-border {
+  border: 4px dashed #D6C7EC;
+  border-radius: 24px;
+}
+
+/* Floating Animations */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(-2deg);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-5deg); }
+  75% { transform: rotate(5deg); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+.animate-float-gentle {
+  animation: floatGentle 3s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2.5s ease-in-out infinite;
+}
+
+.animate-wiggle {
+  animation: wiggle 0.6s ease-in-out infinite;
+}
+
+/* Respect user's reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom Scrollbar for memory card galleries */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1ECF9;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D1C4E9;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B39DDB;
+}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE2E4" />
+      <stop offset="50%" stop-color="#E2ECE9" />
+      <stop offset="100%" stop-color="#DFCCF1" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#7B61FF" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  
+  <rect width="600" height="700" rx="36" fill="url(#bg)" />
+  
+  <!-- Frame border -->
+  <rect x="25" y="25" width="550" height="650" rx="28" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-dasharray="14 10" opacity="0.8" />
+  
+  <!-- Card center -->
+  <rect x="50" y="50" width="500" height="500" rx="24" fill="#FFFFFF" opacity="0.85" filter="url(#shadow)" />
+  
+  <!-- Cute Camera / Portrait Icon -->
+  <g transform="translate(300, 260) scale(1.3)" text-anchor="middle">
+    <!-- Camera Body -->
+    <rect x="-70" y="-50" width="140" height="100" rx="20" fill="#B8C0FF" />
+    <circle cx="0" cy="0" r="34" fill="#E7C6FF" stroke="#FFFFFF" stroke-width="6" />
+    <circle cx="0" cy="0" r="18" fill="#7209B7" opacity="0.7" />
+    <circle cx="8" cy="-8" r="6" fill="#FFFFFF" />
+    <rect x="-40" y="-66" width="30" height="16" rx="6" fill="#C8B6FF" />
+    <circle cx="45" cy="-25" r="8" fill="#FFD166" />
+  </g>
+  
+  <!-- Sparkles & Hearts -->
+  <path d="M 140 130 Q 140 150 120 150 Q 140 150 140 170 Q 140 150 160 150 Q 140 150 140 130 Z" fill="#FFB703" />
+  <path d="M 460 140 Q 460 155 445 155 Q 460 155 460 170 Q 460 155 475 155 Q 460 155 460 140 Z" fill="#FFB703" />
+  
+  <!-- Floating Hearts -->
+  <path d="M 120 450 C 120 435, 100 425, 90 440 C 80 425, 60 435, 60 450 C 60 470, 90 490, 90 490 C 90 490, 120 470, 120 450 Z" fill="#FF85A1" transform="scale(0.8) translate(50, 80)" />
+  <path d="M 520 440 C 520 425, 500 415, 490 430 C 480 415, 460 425, 460 440 C 460 460, 490 480, 490 480 C 490 480, 520 460, 520 440 Z" fill="#FF85A1" transform="scale(0.8) translate(130, 80)" />
+  
+  <!-- Text Label -->
+  <text x="300" y="440" font-family="'Fredoka', 'Quicksand', sans-serif" font-size="34" font-weight="700" fill="#5E503F" text-anchor="middle">PHOTO_1</text>
+  <text x="300" y="480" font-family="'Quicksand', sans-serif" font-size="20" font-weight="600" fill="#9A8C98" text-anchor="middle">✨ Place your photo in /public/assets/photos/ ✨</text>
+  
+  <!-- Bottom banner badge -->
+  <rect x="150" y="580" width="300" height="54" rx="27" fill="#C8B6FF" filter="url(#shadow)" />
+  <text x="300" y="615" font-family="'Quicksand', sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">💖 Special Moment 💖</text>
+</svg>
